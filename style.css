@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #eef2f3, #ffffff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 70px;
+}
+
+/* Layout */
+.container {
+  text-align: center;
+}
+
+/* Title with more top spacing */
+.title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 70px;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+
+.ball-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+/* Ball styling */
+.ball {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  opacity: 0;
+  transform: translateY(0) scale(1);
+}
+
+/* Soft gradient colors */
+#ball1 {
+  background: radial-gradient(circle, #ff9a9e, #ff6a88);
+}
+
+#ball2 {
+  background: radial-gradient(circle, #a1ffce, #64e6c4);
+}
+
+#ball3 {
+  background: radial-gradient(circle, #b8c6ff, #6c63ff);
+}
+
+/* Button */
+button {
+  padding: 12px 25px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #574ed1;
+}
+
+/* Completion message */
+#completed {
+  margin-top: 25px;
+  font-size: 1.3rem;
+  color: #28a745;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
